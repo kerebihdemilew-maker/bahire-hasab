@@ -1,0 +1,223 @@
+body {
+    font-family: 'Nyala', 'Abyssinica SIL', 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    color: #222;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 920px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    border-top: 6px solid #1b5e20;
+}
+
+.nav-header {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 10px;
+}
+
+.nav-btn {
+    text-decoration: none;
+    background-color: #e8f5e9;
+    color: #1b5e20;
+    border: 1px solid #1b5e20;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: #1b5e20;
+    color: #ffffff;
+}
+
+h1 {
+    text-align: center;
+    color: #1b5e20;
+    margin-bottom: 5px;
+}
+
+p.subtitle {
+    text-align: center;
+    color: #555;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+h3 {
+    color: #1b5e20;
+    border-bottom: 2px solid #e8f5e9;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+.input-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    background: #e8f5e9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.inner-section {
+    background: transparent;
+    padding: 0;
+    margin-bottom: 10px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input, select, button {
+    padding: 9px 14px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+button {
+    background-color: #1b5e20;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    align-self: flex-end;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #2e7d32;
+}
+
+.grid-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 12px;
+}
+
+.card {
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-left: 4px solid #fbc02d;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.card span {
+    display: block;
+    font-size: 12px;
+    color: #666;
+}
+
+.card strong {
+    font-size: 17px;
+    color: #1b5e20;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #1b5e20;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.day-finder {
+    background: #fffde7;
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid #fff59d;
+}
+
+.day-result {
+    margin-top: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #d84315;
+    text-align: center;
+}
+
+.sub-result {
+    font-size: 14px;
+    color: #333;
+    font-weight: normal;
+}
+
+.asrkot-box {
+    margin-top: 15px;
+    background: #ffffff;
+    border: 1px dashed #fbc02d;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.asrkot-box h4 {
+    margin: 0 0 8px 0;
+    color: #795548;
+}
+
+.asrkot-box p {
+    margin: 0;
+    font-size: 16px;
+    color: #222;
+    line-height: 1.8;
+}
+
+.calendar-table th {
+    text-align: center;
+    background-color: #2e7d32;
+}
+
+.calendar-table td {
+    text-align: center;
+    height: 45px;
+    width: 14.28%;
+    font-size: 16px;
+}
+
+.calendar-table td.selected-day {
+    background-color: #fbc02d;
+    font-weight: bold;
+    color: #000;
+    border: 2px solid #f57f17;
+}
+
+.calendar-table td.sunday {
+    color: #c62828;
+    font-weight: bold;
+}
