@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>የባሕረ ሐሳብ ቀመር - አዲስ ዓመትና አጽዋማት ማውጫ</title>
+    <link rel="stylesheet" href="bahir_haseb.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1b5e20">
+</head>
+<body>
+
+<div class="container">
+    <div class="nav-header">
+        <a href="bahir_haseb_ref.html" class="nav-btn">ወደ ሙሉ ማመሳከሪያ (Reference) ሂድ ➔</a>
+    </div>
+
+    <h1>የባሕረ ሐሳብ ቀመር ማውጫ</h1>
+    <p class="subtitle">የአዲስ ዓመት (መስከረም 1) ዕለት እና የአጽዋማትና በዓላት ማስያ</p>
+
+    <div class="input-section">
+        <label for="yearInput">ዓመተ ምሕረት (ዓ.ም) ያስገቡ፡-</label>
+        <input type="number" id="yearInput" value="2018" min="1">
+        <button onclick="calculateBahireHasab()">አስላ</button>
+    </div>
+
+    <div class="new-year-box" id="newYearResult"></div>
+
+    <div class="grid-info" id="basicInfo"></div>
+
+    <h3>የዓመቱ አጽዋማትና ተንቀሳቃሽ በዓላት</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>ጾም / በዓል</th>
+                <th>የሚውልበት ቀን</th>
+                <th>ዕለት</th>
+            </tr>
+        </thead>
+        <tbody id="feastsTable"></tbody>
+    </table>
+</div>
+
+<script src="bahir_haseb.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js');
+    });
+  }
+</script>
+</body>
+</html>
